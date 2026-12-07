@@ -1,0 +1,6 @@
+{
+  "name": "MediTrack AI",
+  "description": "Medication Adherence Prediction & Smart Reminder System powered by Machine Learning, adaptive multimodal reminders, caregiver monitoring, and IoT dispenser simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #F8FAFC;
+    color: #0F172A;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Accessibility Mode Overrides for Elderly & High-Contrast Support */
+html.a11y-root {
+  font-size: 20px;
+}
+
+.a11y-mode p,
+.a11y-mode span,
+.a11y-mode td,
+.a11y-mode th,
+.a11y-mode label {
+  line-height: 1.65;
+}
+
+.a11y-mode button,
+.a11y-mode a[role="button"],
+.a11y-mode input,
+.a11y-mode select {
+  min-height: 52px;
+  font-size: 1rem;
+}
+
+.a11y-high-contrast {
+  background-color: #FFFFFF !important;
+  color: #000000 !important;
+}
+
+.a11y-high-contrast .text-slate-400,
+.a11y-high-contrast .text-slate-500,
+.a11y-high-contrast .text-slate-600 {
+  color: #0F172A !important;
+}
+
+.a11y-high-contrast .surface-card {
+  border-color: #0F172A !important;
+  border-width: 2px !important;
+  background-color: #FFFFFF !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
